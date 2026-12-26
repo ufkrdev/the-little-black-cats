@@ -15,7 +15,7 @@
   <a href="#opening-it-the-first-time">How to open it</a>
 </p>
 
-<p align="center"><sub>Free to use · Apple chip (M1 or newer) · macOS 12 or later · 157 MB</sub></p>
+<p align="center"><sub>Free to use · Apple chip (M1 or newer) · macOS 12 or later · 140 MB</sub></p>
 
 <p align="center">
   <img src="images/overview.webp" alt="The app's overview: clients listed down the left with their terminals under them, and each client's terminals as small tiles" width="100%">
@@ -51,7 +51,7 @@ Type what you want done, pick Claude Code or Codex, and it starts in that client
 
 | | |
 | --- | --- |
-| **File** | `The-Little-Black-Cats-Mac.dmg`, 157 MB |
+| **File** | `The-Little-Black-Cats-Mac.dmg`, 140 MB |
 | **Works on** | Macs with an Apple chip (M1 or newer), macOS 12 or later. Not Intel Macs. |
 | **Windows** | Not available yet. It is next. |
 | **You need** | A GitHub account to sign in. To use Claude Code or Codex, have them installed already: they are not included. |
