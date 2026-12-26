@@ -97,7 +97,9 @@ More in the [privacy policy](https://thelittleblackcats.dev/privacy).
 
 | | Free | Pro | Studio |
 | --- | --- | --- | --- |
-| **Price, before tax** | $0 | $19 a month or $209 a year | $49 a month or $539 a year |
+| **Paid monthly** | $0 | $19 a month | $49 a month |
+| **Paid yearly** | $0 | $209 for the year | $539 for the year |
+| **What a year works out at** | | $17.42 a month: save $19 | $44.92 a month: save $49 |
 | **Clients** | 1 | Unlimited | Unlimited |
 | **Terminals** | 2 | 6 in each client | Unlimited |
 | **Claude Code and Codex** | Yes | Yes | Yes |
@@ -108,7 +110,7 @@ More in the [privacy policy](https://thelittleblackcats.dev/privacy).
 | **Folders inside a client** | | | Yes |
 | **Requests inbox, with Slack** | | | Yes |
 
-Everyone starts on Free. To change plan, open **Settings**, then **Plan** in the app.
+Prices are before tax. Everyone starts on Free. To change plan, open **Settings**, then **Plan** in the app.
 
 ## Good to know
 
