@@ -57,7 +57,7 @@ Type what you want done, pick Claude Code or Codex, and it starts in that client
 | **You need** | A GitHub account to sign in. To use Claude Code or Codex, have them installed already: they are not included. |
 | **Cost** | Free, with no time limit. Paid plans are optional. |
 | **Apple's check** | Not done yet, so your Mac shows a warning the first time. The steps below get you past it. |
-| **Updates** | This copy does not update itself. Download the newer one here and replace it. |
+| **Updates** | The app updates itself, from version 0.1.1 on: click “Update ready” when it appears. If you have 0.1.0, download the newer one here once and replace it. |
 
 ## Opening it the first time
 
