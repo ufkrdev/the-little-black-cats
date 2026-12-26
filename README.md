@@ -55,7 +55,7 @@ Type what you want done, pick Claude Code or Codex, and it starts in that client
 | **Works on** | Macs with an Apple chip (M1 or newer), macOS 12 or later. Not Intel Macs. |
 | **Windows** | Not available yet. It is next. |
 | **You need** | A GitHub account to sign in. To use Claude Code or Codex, have them installed already: they are not included. |
-| **Cost** | Free, with no time limit. Paid plans are optional. |
+| **Cost** | Free for 1 client and 2 terminals, with no time limit. [Paid plans](#plans) are optional. |
 | **Apple's check** | Not done yet, so your Mac shows a warning the first time. The steps below get you past it. |
 | **Updates** | The app updates itself, from version 0.1.1 on: click “Update ready” when it appears. If you have 0.1.0, download the newer one here once and replace it. |
 
@@ -100,8 +100,8 @@ More in the [privacy policy](https://thelittleblackcats.dev/privacy).
 | **Paid monthly** | $0 | $19 a month | $49 a month |
 | **Paid yearly** | $0 | $209 for the year | $539 for the year |
 | **What a year works out at** | | $17.42 a month: save $19 | $44.92 a month: save $49 |
-| **Clients** | 1 | Unlimited | Unlimited |
-| **Terminals** | 2 | 6 in each client | Unlimited |
+| **Clients** | 1 | 4 | Unlimited |
+| **Terminals** | 2 | 3 in each client | Unlimited |
 | **Claude Code and Codex** | Yes | Yes | Yes |
 | **See which terminal needs you** | Yes | Yes | Yes |
 | **Managers that hand work to other terminals** | | Yes | Yes |
